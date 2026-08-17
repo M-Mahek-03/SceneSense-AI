@@ -1,0 +1,22 @@
+# SceneSense AI — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Core ML
+torch>=2.1.0
+torchvision>=0.16.0
+ultralytics>=8.2.0          # YOLOv8 / YOLOv11
+git+https://github.com/openai/CLIP.git
+
+# Computer Vision
+opencv-python>=4.9.0
+Pillow>=10.0.0
+numpy>=1.26.0
+
+# API
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9     # for file uploads
+
+# Utilities
+python-dotenv>=1.0.0
+certifi>=2024.2.2           # SSL cert bundle used by CLIP model loader
